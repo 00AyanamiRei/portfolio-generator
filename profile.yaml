@@ -79,15 +79,38 @@ projects:
     github_url: ""
     demo_url: ""
 
-  - title: "Doomscrolling & Moon Survival"
+  - title: "Doomscrolling"
     category: "csharp"
-    badge: "GameDev (Solo & Team)"
+    badge: "GameDev (Team Project)"
     image: ""
     description:
-      - "Doomscrolling: Narrative visual novel developed in a team using Git version control and task distribution."
-      - "Moon Survival: Solo 3D/2D action-survival game featuring combat mechanics, artifact collection, and quest progression."
-    tags: ["C#", "Unity", "Game Logic", "Team Collaboration"]
+      - "Narrative visual novel developed in a cross-functional team with clear task distribution and Git branching workflows."
+      - "Implemented gameplay logic, dialogue state transitions, and UI interactions in C# and Unity."
+    tags: ["C#", "Unity", "Team Collaboration", "Git Workflow"]
+    github_url: "https://github.com/00AyanamiRei/doomscrolling"
+    demo_url: ""
+
+  - title: "Moon Survival"
+    category: "csharp"
+    badge: "GameDev (Solo Project)"
+    image: ""
+    description:
+      - "Solo action-survival game built from scratch in Unity and C#."
+      - "Engineered core combat mechanics, enemy AI behavior, artifact collection, and quest progression systems."
+    tags: ["C#", "Unity", "Game Logic", "State Machines"]
     github_url: "https://github.com/00AyanamiRei/moon-survival"
+    demo_url: ""
+
+  - title: "IoT Smart Pet Feeder"
+    category: "python"
+    badge: "IoT & Cloud Automation"
+    image: ""
+    description:
+      - "Engineered an automated pet feeding system on Raspberry Pi controlling physical dispensing motors and collecting real-time sensor telemetry."
+      - "Deployed an Azure-hosted web portal allowing users to pair physical devices with a Telegram bot for remote control, scheduled automation, alerts, and telemetry charts."
+    tags:
+      ["Python 3", "Raspberry Pi", "Microsoft Azure", "Telegram Bot API", "SQL"]
+    github_url: ""
     demo_url: ""
 
 experience:
@@ -126,13 +149,24 @@ skills:
       "Unity",
       "Vue.js",
       "React",
+      "Jinja2",
     ]
-  Databases & Cloud: ["PostgreSQL", "MySQL", "SQLite", "H2", "Microsoft Azure"]
-  Tools & Practices:
+  Databases, Cloud & IoT:
+    [
+      "PostgreSQL",
+      "MySQL",
+      "SQLite",
+      "H2",
+      "Microsoft Azure",
+      "Raspberry Pi (GPIO)",
+      "Telegram Bot API",
+    ]
+  Tools, AI & Practices:
     [
       "Git (GitHub/GitLab)",
       "GitHub Actions",
       "REST APIs",
+      "Ollama LLM",
       "Figma",
       "Unit & Headless UI Testing",
     ]
