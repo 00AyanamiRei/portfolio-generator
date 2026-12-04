@@ -99,7 +99,7 @@ projects:
       - "Engineered core combat mechanics, enemy AI behavior, artifact collection, and quest progression systems."
     tags: ["C#", "Unity", "Game Logic", "State Machines"]
     github_url: "https://github.com/00AyanamiRei/moon-survival"
-    demo_url: ""
+    demo_url: "https://00ayanamirei.itch.io/energy-collector"
 
   - title: "IoT Smart Pet Feeder"
     category: "python"
