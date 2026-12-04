@@ -88,7 +88,7 @@ projects:
       - "Implemented gameplay logic, dialogue state transitions, and UI interactions in C# and Unity."
     tags: ["C#", "Unity", "Team Collaboration", "Git Workflow"]
     github_url: "https://github.com/00AyanamiRei/doomscrolling"
-    demo_url: ""
+    demo_url: "https://oleh-hul.itch.io/doom-scrolling"
 
   - title: "Moon Survival"
     category: "csharp"
