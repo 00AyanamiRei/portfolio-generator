@@ -22,6 +22,27 @@ hero:
     email: "kozlovmax27056@gmail.com"
 
 projects:
+  - title: "DriverAI"
+    category: "csharp"
+    badge: "Desktop & Local AI"
+    image: ""
+    description:
+      - "Windows desktop application (.NET 10, Avalonia UI) for safe driver scanning, DriverStore cleanup, automated SHA-256 backups, and local AI diagnostics."
+      - "Designed an isolated privilege-separation architecture communicating between the standard UI process and an elevated UAC worker via Named Pipes IPC."
+      - "Integrated local AI backends (Ollama HTTP API & LLamaSharp in-process GGUF inference) and covered core business logic with 124+ xUnit tests (70.8%+ coverage)."
+    tags:
+      [
+        ".NET 10",
+        "C#",
+        "Avalonia UI",
+        "Named Pipes IPC",
+        "Ollama",
+        "LLamaSharp",
+        "xUnit",
+      ]
+    github_url: "https://github.com/00AyanamiRei/DriverAI"
+    demo_url: ""
+
   - title: "Japanese Dictation Trainer"
     category: "python"
     badge: "Solo Project"
@@ -142,6 +163,8 @@ skills:
   Frameworks & Libraries:
     [
       "Spring Boot",
+      ".NET 10",
+      "Avalonia UI",
       "PySide6 (Qt)",
       "NumPy",
       "WPF",
@@ -167,8 +190,9 @@ skills:
       "GitHub Actions",
       "REST APIs",
       "Ollama LLM",
+      "LLamaSharp",
       "Figma",
-      "Unit & Headless UI Testing",
+      "xUnit / Headless UI Testing",
     ]
 
 certificates:
